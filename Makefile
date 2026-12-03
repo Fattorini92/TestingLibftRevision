@@ -9,7 +9,11 @@ VPATH = Testerlibft
 SRC = ftputchar.c ftputnbr.c ftatoi.c ftputstr.c\
 ftislower.c ftisupper.c ftisalpha.c ftisdigit.c\
 ftisalnum.c ftisprint.c ftstrlen.c ftmemset.c\
+<<<<<<< HEAD
 ftbzero.c ftmemcpy.c ftmemmove.c ftstrlcpy.c\
+=======
+ftbzero.c ftmemcpy.c ftmemmove.c ftstrlcpy.c
+>>>>>>> refs/remotes/origin/main
 
 AR = ar rcs
 

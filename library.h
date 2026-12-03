@@ -27,6 +27,10 @@ void *ftmemset(void *s, int c, size_t n);
 void ftbzero(void *s, size_t n);
 void *ftmemcpy(void *dest, const void *src, size_t n);
 void *ftmemmove(void *dest, const void *src, size_t n);
+<<<<<<< HEAD
 size_t ftstrlcpy(char *dst, const char *src, size_t size);
+=======
+size_t ftstrlcpy (char *dest, const char *src, size_t size);
+>>>>>>> refs/remotes/origin/main
 
 #endif
